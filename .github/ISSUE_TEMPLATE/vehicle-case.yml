@@ -1,0 +1,48 @@
+name: Vehicle troubleshooting case
+description: Add a case to the public vehicle troubleshooting tracker.
+body:
+  - type: dropdown
+    id: vehicle
+    attributes:
+      label: Vehicle type
+      options:
+        - Kickscooter
+        - Gokart
+        - E-scooter
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Exact model
+      placeholder: GoKart Pro 2
+    validations:
+      required: true
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: Symptoms and when they occur
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Error code
+  - type: input
+    id: previous
+    attributes:
+      label: Previous case ID
+      placeholder: CASE-001
+  - type: textarea
+    id: checks
+    attributes:
+      label: Troubleshooting steps and results
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix that worked
+      description: When you confirm a fix, add it here and close the issue to move it to Solutions found.
+  - type: textarea
+    id: verified
+    attributes:
+      label: How the fix was verified
